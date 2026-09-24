@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+backend/venv/
+backend/.venv/
+.env
+
+# Node
+node_modules/
+dist/
+.vite/
+
+# Data & generated artifacts
+data/raw/*
+data/processed/*
+ml_models/*
+!**/.gitkeep
+
+# misc
+.DS_Store
+*.log
+
+# local databases
+*.db

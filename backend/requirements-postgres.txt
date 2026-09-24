@@ -1,0 +1,4 @@
+# Install alongside requirements.txt to use PostgreSQL instead of SQLite:
+#   pip install -r requirements-postgres.txt
+# then set DATABASE_URL=postgresql+psycopg://user:pass@localhost:5432/threatlens
+psycopg[binary]>=3.1
